@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div class="w-full h-screen bg-zinc-900 p-10 text-white">
+      <a href="/read" class="text-blue-500">Read User</a>
+      <h1 class="text-3xl tracking-tighter pb-3 mt-10">Create User</h1>
+      <hr class="p-3" />
+      <form action="/create" method="post" class="flex flex-col gap-3 w-80">
+        <input
+          type="text"
+          class="p-2 bg-transparent border-2 border-gray-800 bg-grey-900 rounded-lg"
+          name="name"
+          placeholder="Enter Name"
+        />
+        <input
+          type="text"
+          class="p-2 bg-transparent border-2 border-gray-800 bg-grey-900 rounded-lg"
+          name="email"
+          placeholder="Enter Email"
+        />
+        <input
+          type="text"
+          class="p-2 bg-transparent border-2 border-gray-800 bg-grey-900 rounded-lg"
+          name="image"
+          placeholder="image url"
+        />
+        <input
+          type="submit"
+          class="bg-blue-500 p-2 border-2 rounded-lg ml-2"
+          placeholder="Create User"
+        />
+      </form>
+    </div>
+  </body>
+</html>
